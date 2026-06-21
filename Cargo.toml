@@ -1,0 +1,3 @@
+[workspace]
+members = ["lessons/01_error_handling", "lessons/02_traits_generics", "lessons/03_async_tokio", "lessons/04_shared_state", "lessons/05_sqlx", "lessons/06_axum"]
+resolver = "2"

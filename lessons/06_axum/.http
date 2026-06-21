@@ -1,0 +1,13 @@
+###
+POST http://127.0.0.1:3000/jobs
+Content-Type: application/json
+
+{
+  "job_type": "email"
+}
+
+###
+GET http://127.0.0.1:3000/jobs/fake-id-123
+
+### 
+GET http://127.0.0.1:3000/trigger
